@@ -17,7 +17,7 @@
 
 
 [![kitab.illm.me](https://img.shields.io/badge/🌐%20Visit-kitab.illm.me-4A90D9?style=for-the-badge)](https://kitab.illm.me)
-[![Follow on GitHub](https://img.shields.io/badge/Follow-@kitab-e-illm-181717?style=for-the-badge&logo=github)](https://github.com/kitab-e-illm)
+[![Follow on GitHub](https://img.shields.io/badge/Follow-@kitab--e--illm-181717?style=for-the-badge&logo=github)](https://github.com/kitab-e-illm)
 [![Contact](https://img.shields.io/badge/Email-hello@illm.me-D44638?style=for-the-badge&logo=gmail&logoColor=white)](mailto:hello@illm.me)
 
 
